@@ -52,6 +52,7 @@ requirements:
     - libmetatomic-torch >={{ version }},<0.2
     - python-metatensor-torch >=0.10.0,<0.11
     - python-metatensor-operations >=0.5.0,<0.6
+    - python-metatensor-learn >=0.6.0,<0.7
     - wigners >=0.4.0,<0.5
 
 test:
